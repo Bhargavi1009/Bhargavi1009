@@ -39,7 +39,7 @@ Augmented Reality integrated with real-time chat to enhance online furniture sho
 - Cleared first stage of **Smart India Hackathon 2024**  
 - **State-level finalist** in **TATA Imagination Challenge 2024**  
 - **Zonal-level participant** in **TATA Crucible Campus Quiz 2024**  
-- 1st place in **Aptimind Contest (Sep 2024)** with ₹3000 cash prize
+- 2nd place in **Aptimind Contest (Sep 2024)** with ₹3000 cash prize
 
 ---
 
@@ -65,3 +65,4 @@ Augmented Reality integrated with real-time chat to enhance online furniture sho
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhargavi1009)  
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mbr8004@gmail.com)  
 [![Resume](https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1uxhMnxJjxRNdXYxkCiYPXI9iq-5nfz8a/view?usp=sharing)
+
