@@ -47,41 +47,63 @@ I enjoy transforming ideas into practical applications, exploring emerging techn
 ## 🚀 Featured Projects
 
 ### 🌿 1. Quantum-Based Plant Leaf Disease Classification
+Quantum-based machine learning project for plant leaf disease classification.
 
-A major project exploring quantum-based machine learning techniques for classifying plant leaf diseases.
+**Tech Stack:** Python · Machine Learning · Quantum Machine Learning
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/Quantum-Based-Plant-Leaf-Disease-Classification-Major-project-)
-- 🤗 [Hugging Face Demo](https://huggingface.co/spaces/Bhargavi1009/Plant_Disease_Detection_QML)
+- 🤗 [Hugging Face Live Demo](https://huggingface.co/spaces/Bhargavi1009/Plant_Disease_Detection_QML)
 
 ### 🤖 2. AI Document Assistant
+AI-powered document assistant for PDF summarization and question answering using Gemini AI.
 
-An AI-powered application for PDF summarization and question answering using Gemini AI.
+**Tech Stack:** Python · Streamlit · Gemini AI · Generative AI
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/AI-Document-Assistant)
+- 🚀 [Streamlit Live Demo](ADD_YOUR_AI_ASSISTANT_STREAMLIT_URL)
 
 ### 🛋️ 3. Augmented Reality Furniture
+Interactive furniture visualization using augmented reality.
 
-An augmented reality-based furniture project designed to enhance interactive furniture visualization.
+**Tech Stack:** HTML · CSS · JavaScript · Augmented Reality
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/AugmentedReality-Furniture)
 
 ### 💰 4. FinTrack
+Personal finance management application for tracking income and expenses.
 
-A personal finance management application built to help users manage and track their finances.
+**Tech Stack:** HTML · CSS · JavaScript
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/FinTrack)
+- 🌐 [GitHub Pages Live Demo](https://bhargavi1009.github.io/FinTrack/)
 
 ### ✋ 5. GestureSpeak – Sign to Text to Speech
+Application for translating sign language gestures into text and speech.
 
-A Python-based application that aims to translate sign language gestures into text and speech.
+**Tech Stack:** Python · Computer Vision · Machine Learning · Speech Processing
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/GestureSpeak-sign-to-text-to-speech)
 
 ### ✈️ 6. TripNest
+Travel-related web application with an interactive user experience.
 
-A JavaScript-based travel project designed to provide a travel-related web experience.
+**Tech Stack:** HTML · CSS · JavaScript
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/TripNest)
+- 🌐 [GitHub Pages Live Demo](https://bhargavi1009.github.io/TripNest/)
+
+### 🛡️ Additional Live Project – Transaction Fraud Detection System
+
+Machine learning application for detecting potentially fraudulent financial transactions.
+
+**Tech Stack:** Python · Streamlit · Scikit-learn · Pandas · NumPy · Joblib · Matplotlib
+
+- 💻 [GitHub Repository](https://github.com/Bhargavi1009/Transaction-Fraud-Detection-System)
+- 🚀 [Streamlit Live Demo](https://transaction-fraud-detection-system-hohnmktiotgyw4lwbfhqfj.streamlit.app/)
+
+---
+
+⭐ [Explore all my GitHub projects](https://github.com/Bhargavi1009)
 
 ---
 
