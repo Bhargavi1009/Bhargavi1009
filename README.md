@@ -54,7 +54,7 @@ Quantum-based machine learning project for plant leaf disease classification.
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/Quantum-Based-Plant-Leaf-Disease-Classification-Major-project-)
 - 🤗 [Hugging Face Live Demo](https://huggingface.co/spaces/Bhargavi1009/Plant_Disease_Detection_QML)
 
-### ### 🤖 2. AI Document Assistant
+### 🤖 2. AI Document Assistant
 
 AI-powered document assistant for PDF summarization and question answering using Gemini AI.
 
@@ -132,7 +132,7 @@ I'm always excited to connect with developers, collaborate on innovative ideas a
 
 - 💼 **GitHub:** [@Bhargavi1009](https://github.com/Bhargavi1009)
 - 📧 **Email:** [mbr8004@gmail.com]
-- 🔗 **LinkedIn:** [https://www.linkedin.com/in/bhargavi-marthala-42063b264/]
+- 🔗 **LinkedIn:** [@Bhargavi Marthala](https://www.linkedin.com/in/bhargavi-marthala-42063b264/)
 
 ---
 
