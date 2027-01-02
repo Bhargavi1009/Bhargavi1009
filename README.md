@@ -54,13 +54,14 @@ Quantum-based machine learning project for plant leaf disease classification.
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/Quantum-Based-Plant-Leaf-Disease-Classification-Major-project-)
 - 🤗 [Hugging Face Live Demo](https://huggingface.co/spaces/Bhargavi1009/Plant_Disease_Detection_QML)
 
-### 🤖 2. AI Document Assistant
+### ### 🤖 2. AI Document Assistant
+
 AI-powered document assistant for PDF summarization and question answering using Gemini AI.
 
-**Tech Stack:** Python · Streamlit · Gemini AI · Generative AI
+**Tech Stack:** Python · Streamlit · Gemini AI · Generative AI · PyPDF
 
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/AI-Document-Assistant)
-- 🚀 [Streamlit Live Demo](ADD_YOUR_AI_ASSISTANT_STREAMLIT_URL)
+- 🚀 [Streamlit Live Demo](https://ai-document-assistant-aqdugtctwpkmkkxgpr9yhw.streamlit.app/)
 
 ### 🛋️ 3. Augmented Reality Furniture
 Interactive furniture visualization using augmented reality.
@@ -116,11 +117,12 @@ Machine learning application for detecting potentially fraudulent financial tran
 
 ## 📊 My GitHub Journey
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhargavi1009&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhargavi1009&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhargavi1009&show_icons=true&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Bhargavi1009&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhargavi1009&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=Bhargavi1009&theme=tokyonight)
 
 ---
 
