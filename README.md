@@ -101,9 +101,6 @@ Machine learning application for detecting potentially fraudulent financial tran
 - 💻 [GitHub Repository](https://github.com/Bhargavi1009/Transaction-Fraud-Detection-System)
 - 🚀 [Streamlit Live Demo](https://transaction-fraud-detection-system-hohnmktiotgyw4lwbfhqfj.streamlit.app/)
 
----
-
-⭐ [Explore all my GitHub projects](https://github.com/Bhargavi1009)
 
 ---
 
